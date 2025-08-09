@@ -1,0 +1,13 @@
+[package]
+name = "my-redis"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+mini-redis = "0.4"
+bytes = "1"
+dashmap = "6.1.0"
+monoio = { version = "0.2.4", features = ["bytes"] }
+itoa = "1"
+ahash = "0.8"
